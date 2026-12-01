@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغة CSS ودورها في تصميم صفحات الويب</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #263445;
+            margin: 0;
+            padding: 0;
+            line-height: 1.9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #123c69, #2878a5);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #176b87;
+            border-right: 5px solid #e6a23c;
+            padding-right: 12px;
+            font-size: 23px;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            padding-right: 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .image-box {
+            text-align: center;
+        }
+
+        .image-box img {
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            margin: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ccd6df;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #176b87;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf4f8;
+        }
+
+        a {
+            color: #176b87;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            background-color: #e6a23c;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            margin: 10px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c88725;
+        }
+
+        #welcome {
+            color: #176b87;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>لغة CSS ودورها في تصميم صفحات الويب</h1>
+    <p>بحث عن أهمية لغة CSS في تنسيق وتصميم المواقع الإلكترونية</p>
+    <p>إعداد: Menna Taha Hassan</p>
+    <p>الرقم الجامعي: 2501234</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>المقدمة</h2>
+        <p>
+            تعرف لغة CSS بأنها لغة أوراق الأنماط الانسيابية
+            (Cascading Style Sheets)، وهي اللغة المسؤولة عن
+            تصميم وتنسيق صفحات الويب وتحديد شكلها الخارجي،
+            مثل الألوان والخطوط والأحجام والخلفيات، بعد
+            بنائها باستخدام لغة HTML.
+        </p>
+
+        <p>وتتمثل أهمية لغة CSS في النقاط التالية:</p>
+        <ul>
+            <li>التحكم الكامل في المظهر الخارجي للصفحة.</li>
+            <li>الفصل بين المحتوى والتصميم.</li>
+            <li>إنشاء تصميم متجاوب مع مختلف الأجهزة.</li>
+            <li>إضافة الحركات والتأثيرات البصرية.</li>
+            <li>سرعة تحميل الصفحات وتنظيم الأكواد.</li>
+            <li>توفير الوقت والجهد في تصميم المواقع.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>الهيكل العام لكتابة أكواد CSS (Syntax)</h2>
+
+        <ol>
+            <li>
+                المحدد (Selector): يحدد عنصر HTML الذي نريد
+                تطبيق التنسيق عليه مثل h1 أو p.
+            </li>
+
+            <li>
+                الإعلان (Declaration Block): يوضع بين القوسين
+                المعقوفين {} ويحتوي على الخصائص والقيم.
+            </li>
+
+            <li>
+                الخاصية (Property): السمة التي نريد تغييرها
+                مثل color و font-size.
+            </li>
+
+            <li>
+                القيمة (Value): النتيجة المطلوبة للخاصية
+                مثل blue أو 16px.
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>طرق ربط CSS بلغة HTML</h2>
+
+        <ul>
+            <li>
+                الخارجي (External CSS): كتابة الأكواد في ملف
+                منفصل بامتداد .css وربطه بصفحة HTML.
+            </li>
+
+            <li>
+                الداخلي (Internal CSS): وضع أكواد التنسيق
+                داخل وسم style في رأس الصفحة head.
+            </li>
+
+            <li>
+                المضمن (Inline CSS): كتابة التنسيق مباشرة
+                داخل وسم HTML باستخدام الخاصية style.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>مفهوم نموذج الصندوق (Box Model)</h2>
+
+        <p>
+            يعتبر نموذج الصندوق من القواعد الأساسية في تصميم
+            صفحات الويب، حيث يتعامل متصفح الإنترنت مع كل
+            عنصر HTML على أنه صندوق يتكون من أربعة أجزاء:
+        </p>
+
+        <ul>
+            <li>المحتوى (Content): النص أو الصورة الموجودة داخل العنصر.</li>
+            <li>الحشوة (Padding): المساحة المحيطة بالمحتوى من الداخل.</li>
+            <li>الحدود (Border): الإطار المحيط بالحشوة والمحتوى.</li>
+            <li>الهامش (Margin): المساحة الخارجية التي تفصل العنصر عن العناصر الأخرى.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>المكونات الوظيفية الرئيسية</h2>
+
+        <ul>
+            <li>Selector: تحديد عنصر HTML المستهدف بالتنسيق.</li>
+            <li>Property: تحديد الخاصية المراد تغييرها.</li>
+            <li>Value: تحديد القيمة الجديدة للخاصية.</li>
+            <li>Declaration: الجمع بين الخاصية والقيمة.</li>
+        </ul>
+    </section>
+
+    <section class="image-box">
+        <h2>صورة توضيحية للغة CSS</h2>
+
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
+            alt="شعار لغة CSS3">
+
+        <p>شعار لغة CSS3 المستخدمة في تنسيق وتصميم صفحات الويب.</p>
+    </section>
+
+    <section>
+        <h2>جدول يوضح مكونات نموذج الصندوق</h2>
+
+        <table>
+            <tr>
+                <th>العنصر</th>
+                <th>الكود</th>
+                <th>المفهوم</th>
+            </tr>
+
+            <tr>
+                <td>المحتوى</td>
+                <td>Content</td>
+                <td>النص أو الصورة داخل الصندوق.</td>
+            </tr>
+
+            <tr>
+                <td>الحشوة</td>
+                <td>Padding</td>
+                <td>المساحة المحيطة بالمحتوى من الداخل.</td>
+            </tr>
+
+            <tr>
+                <td>الحدود</td>
+                <td>Border</td>
+                <td>الإطار المحيط بالحشوة والمحتوى.</td>
+            </tr>
+
+            <tr>
+                <td>الهامش</td>
+                <td>Margin</td>
+                <td>المساحة الخارجية التي تفصل العناصر.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>المراجع</h2>
+
+        <ul>
+            <li>
+                <a href="https://www.hsoub.com/"
+                   target="_blank">
+                   موسوعة حسوب الرقمية
+                </a>
+            </li>
+
+            <li>
+                <a href="https://developer.mozilla.org/ar/docs/Web/CSS"
+                   target="_blank">
+                   توثيق CSS من MDN
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.w3schools.com/css/"
+                   target="_blank">
+                   موقع W3Schools لتعلم CSS
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section style="text-align:center;">
+        <h2>التفاعل مع الزائر</h2>
+
+        <button onclick="welcomeVisitor()">
+            اضغط هنا للترحيب
+        </button>
+
+        <button onclick="changeBackground()">
+            تغيير لون الخلفية
+        </button>
+
+        <p id="welcome"></p>
+    </section>
+
+</div>
+
+<footer>
+    <p>إعداد الطالبة: Menna Taha Hassan</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script>
+    function welcomeVisitor() {
+        document.getElementById("welcome").innerHTML =
+            "أهلاً وسهلاً بك في صفحة البحث عن لغة CSS، نتمنى لك قراءة ممتعة!";
+    }
+
+    function changeBackground() {
+        document.body.style.backgroundColor =
+            document.body.style.backgroundColor === "rgb(255, 243, 224)"
+            ? "#f1f5f9"
+            : "#fff3e0";
+    }
+</script>
+
+</body>
+</html>
